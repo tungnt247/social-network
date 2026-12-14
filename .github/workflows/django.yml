@@ -45,3 +45,4 @@ jobs:
         DBPASSWORD:  ${{ job.services.mysql.env.MYSQL_ROOT_PASSWORD }}
         DBHOST: mysql
         DBPORT: ${{ job.services.mysql.ports[3306] }}
+        SECRET_KEY: ci-only-not-a-real-key
